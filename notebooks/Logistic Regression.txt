@@ -1,0 +1,27 @@
+Logistic Regression
+Train Accuracy: 0.9114
+Test Accuracy : 0.8204
+
+Naive Bayes
+Train Accuracy: 0.7600
+Test Accuracy : 0.8613
+
+KNN
+Train Accuracy: 0.9542
+Test Accuracy : 0.9096
+
+SVM
+Train Accuracy: 0.9109
+Test Accuracy : 0.8283
+
+Decision Tree
+Train Accuracy: 0.9927
+Test Accuracy : 0.9173
+
+Random Forest
+Train Accuracy: 0.9927
+Test Accuracy : 0.9240
+
+Gradient Boosting
+Train Accuracy: 0.9443
+Test Accuracy : 0.8929
